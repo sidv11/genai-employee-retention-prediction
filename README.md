@@ -1,7 +1,7 @@
 # 👨‍💼 GenAI-Powered Employee Retention Prediction & HR Decision Support System
 
 ### Machine Learning + Large Language Model (LLM) based HR Analytics Capstone
-A Machine Learning-based Employee Retention Prediction System developed to identify employees who are likely to seek a job change. The project helps organizations improve retention strategies, workforce planning, and recruitment decisions through predictive analytics.
+A Machine Learning-based Employee Retention Prediction System developed to identify employees who are liely to seek a job change. The project helps organizations improve retention strategies, workforce planning, and recruitment decisions through predictive analytics.
 
 ---
 
